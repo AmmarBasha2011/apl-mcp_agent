@@ -1,0 +1,20 @@
+{
+  "name": "mcp_agent",
+  "package": "mcp-agent",
+  "version": "1.0.0",
+  "title": "مكتبة mcp_agent للغة APL",
+  "description": "مكتبة mcp_agent للغة APL. كلمات عربية للغة APL تلف حزمة mcp_agent.",
+  "entry": "mcp_agent_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "mcp-agent"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "mcp_agent"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-mcp_agent"
+}
